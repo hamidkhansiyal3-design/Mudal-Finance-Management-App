@@ -22,7 +22,7 @@ async function runAssistant({ user, history, timezone }) {
   await ensureCategories(user);
   const tz = safeTz(timezone || 'UTC');
   const now = new Date();
-  const currency = user.currency || 'LKR';
+  const currency = user.currency || 'PKR';
   const ctx = { user, tz, now, currency };
 
   const system = buildSystemPrompt({ user, now, tz, currency, confirmAmount: CONFIRM_AMOUNT().toLocaleString('en-US') });
@@ -96,7 +96,7 @@ async function runConfirmed({ user, tool: name, args, timezone }) {
   await ensureCategories(user);
   const tool = TOOLS[name];
   if (!tool) throw new ToolError('Unknown action');
-  const ctx = { user, tz: safeTz(timezone || 'UTC'), now: new Date(), currency: user.currency || 'LKR' };
+  const ctx = { user, tz: safeTz(timezone || 'UTC'), now: new Date(), currency: user.currency || 'PKR' };
   const out = await tool.run(args || {}, ctx);
   return {
     reply: out.message || 'Done!',
