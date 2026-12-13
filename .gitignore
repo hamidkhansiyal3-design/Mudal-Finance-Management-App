@@ -1,0 +1,4 @@
+app/mudal/node_modules
+Backend/mudal-backend/node_modules
+**/.DS_Store
+Backend/mudal-backend/.env
