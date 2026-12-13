@@ -1,12 +1,12 @@
 /**
  * Format a number as currency string
  * @param {number} amount
- * @param {string} currency - Currency code (LKR, USD, EUR, GBP)
+ * @param {string} currency - Currency code (PKR, USD, EUR, GBP)
  * @param {boolean} showSign - Whether to prefix +/- sign
  */
-export const formatCurrency = (amount, currency = 'LKR', showSign = false) => {
+export const formatCurrency = (amount, currency = 'PKR', showSign = false) => {
   const symbols = {
-    LKR: 'Rs.',
+    PKR: 'Rs.',
     USD: '$',
     EUR: '\u20AC',
     GBP: '\u00A3',
@@ -38,8 +38,8 @@ export const formatCurrency = (amount, currency = 'LKR', showSign = false) => {
 /**
  * Compact currency format for tight spaces
  */
-export const formatCompact = (amount, currency = 'LKR') => {
-  const symbols = { LKR: 'Rs.', USD: '$', EUR: '\u20AC', GBP: '\u00A3', INR: '\u20B9' };
+export const formatCompact = (amount, currency = 'PKR') => {
+  const symbols = { PKR: 'Rs.', USD: '$', EUR: '\u20AC', GBP: '\u00A3', INR: '\u20B9' };
   const symbol = symbols[currency] || currency + ' ';
   const abs = Math.abs(amount);
 
