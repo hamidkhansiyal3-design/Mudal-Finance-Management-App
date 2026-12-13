@@ -8,14 +8,14 @@ import InputField from '../../components/InputField';
 import PillButton from '../../components/PillButton';
 import useAuthStore from '../../store/authStore';
 
-const CURRENCIES = ['LKR', 'USD', 'EUR', 'GBP', 'INR'];
+const CURRENCIES = ['PKR', 'USD', 'EUR', 'GBP', 'INR'];
 
 const EditProfileScreen = ({ navigation }) => {
   const { colors } = useThemeStore();
   const styles = getStyles(colors);
   const { user, updateProfile, isLoading } = useAuthStore();
   const [name, setName] = useState(user?.name || '');
-  const [currency, setCurrency] = useState(user?.currency || 'LKR');
+  const [currency, setCurrency] = useState(user?.currency || 'PKR');
   const [occupation, setOccupation] = useState(user?.occupation || '');
   const [phoneNumber, setPhoneNumber] = useState(user?.phoneNumber || '');
 

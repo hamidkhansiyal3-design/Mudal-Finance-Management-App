@@ -72,7 +72,7 @@ const ProfileScreen = ({ navigation }) => {
                 <Text style={styles.userOccupation}>{user.occupation}</Text>
               ) : (
                 <Text style={styles.userSalary}>
-                  Salary: {user?.currency || 'LKR'} {user?.monthlySalary?.toLocaleString() || '0'}
+                  Salary: {user?.currency || 'PKR'} {user?.monthlySalary?.toLocaleString() || '0'}
                 </Text>
               )}
             </View>
