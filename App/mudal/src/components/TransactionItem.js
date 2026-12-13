@@ -11,7 +11,7 @@ import typography from '../constants/typography';
 import CategoryIcon from './CategoryIcon';
 import { formatCurrency } from '../utils/formatCurrency';
 
-const TransactionItem = ({ transaction, currency = 'LKR', onPress }) => {
+const TransactionItem = ({ transaction, currency = 'PKR', onPress }) => {
   const { colors } = useThemeStore();
   const styles = getStyles(colors);
   const isIncome = transaction.type === 'income';

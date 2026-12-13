@@ -3,10 +3,10 @@ import { View, Text, TextInput, StyleSheet } from 'react-native';
 import useThemeStore from '../store/themeStore';
 import typography from '../constants/typography';
 
-const AmountInput = ({ value, onChangeText, currency = 'LKR' }) => {
+const AmountInput = ({ value, onChangeText, currency = 'PKR' }) => {
   const { colors } = useThemeStore();
   const styles = getStyles(colors);
-  const symbol = { LKR: 'Rs.', USD: '$', EUR: '€', GBP: '£', INR: '₹' }[currency] || currency;
+  const symbol = { PKR: 'Rs.', USD: '$', EUR: '€', GBP: '£', INR: '₹' }[currency] || currency;
 
   return (
     <View style={styles.container}>
