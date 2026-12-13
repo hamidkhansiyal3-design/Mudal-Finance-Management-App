@@ -25,7 +25,7 @@ const UserSchema = new mongoose.Schema({
   },
   currency: {
     type: String,
-    default: 'LKR',
+    default: 'PKR',
   },
   monthlySalary: {
     type: Number,
