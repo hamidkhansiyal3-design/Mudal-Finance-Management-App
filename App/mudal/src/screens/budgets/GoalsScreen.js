@@ -15,7 +15,7 @@ const GoalsScreen = ({ navigation }) => {
   const styles = getStyles(colors);
   const { user } = useAuthStore();
   const { goals, fetchGoals, isLoading, deleteGoal } = useGoalStore();
-  const currency = user?.currency || 'LKR';
+  const currency = user?.currency || 'PKR';
 
   useEffect(() => {
     fetchGoals();

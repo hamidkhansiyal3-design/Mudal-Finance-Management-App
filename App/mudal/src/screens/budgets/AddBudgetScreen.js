@@ -18,7 +18,7 @@ const AddBudgetScreen = ({ navigation, route }) => {
   const { user } = useAuthStore();
   const { addBudget, updateBudget, deleteBudget, isLoading } = useBudgetStore();
   const { categories, fetchCategories } = useCategoryStore();
-  const currency = user?.currency || 'LKR';
+  const currency = user?.currency || 'PKR';
   const [selectedCategory, setSelectedCategory] = useState(editBudget?.category || null);
   const [limit, setLimit] = useState(editBudget?.limit?.toString() || '');
 

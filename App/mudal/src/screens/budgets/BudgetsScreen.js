@@ -27,7 +27,7 @@ const BudgetsScreen = ({ navigation }) => {
   const { user } = useAuthStore();
   const { budgets, fetchBudgets } = useBudgetStore();
   const [refreshing, setRefreshing] = useState(false);
-  const currency = user?.currency || 'LKR';
+  const currency = user?.currency || 'PKR';
 
   const totalBudget = budgets.reduce((s, b) => s + b.limit, 0);
   const totalSpent = budgets.reduce((s, b) => s + (b.spent || 0), 0);

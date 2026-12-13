@@ -16,7 +16,7 @@ const AddGoalScreen = ({ navigation, route }) => {
   const edit = route?.params?.goal;
   const { user } = useAuthStore();
   const { addGoal, updateGoal, deleteGoal, isLoading } = useGoalStore();
-  const currency = user?.currency || 'LKR';
+  const currency = user?.currency || 'PKR';
 
   const [title, setTitle] = useState(edit?.title || '');
   const [target, setTarget] = useState(edit?.targetAmount?.toString() || '');

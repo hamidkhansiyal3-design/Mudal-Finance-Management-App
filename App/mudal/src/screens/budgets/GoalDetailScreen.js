@@ -14,7 +14,7 @@ const GoalDetailScreen = ({ navigation, route }) => {
   const styles = getStyles(colors);
   const { goal } = route.params;
   const { user } = useAuthStore();
-  const currency = user?.currency || 'LKR';
+  const currency = user?.currency || 'PKR';
 
   const progress = Math.min(goal.currentAmount / goal.targetAmount, 1);
   const percentage = Math.round(progress * 100);

@@ -7,7 +7,7 @@ import CategoryIcon from './CategoryIcon';
 import ProgressBar from './ProgressBar';
 import { formatCurrency } from '../utils/formatCurrency';
 
-const BudgetCard = ({ budget, currency = 'LKR', onPress }) => {
+const BudgetCard = ({ budget, currency = 'PKR', onPress }) => {
   const { colors } = useThemeStore();
   const styles = getStyles(colors);
   const { category, limit, spent = 0 } = budget;
