@@ -9,7 +9,7 @@ const MOCK_USER = {
   _id: 'mock_user_001',
   name: 'Inesh',
   email: 'user@mail.com',
-  currency: 'LKR',
+  currency: 'PKR',
   createdAt: new Date().toISOString(),
 };
 
@@ -50,14 +50,14 @@ const useAuthStore = create((set, get) => ({
     set({ isLoading: true, error: null });
 
     if (USE_MOCK) {
-      const mockUser = { ...MOCK_USER, name, email, currency: currency || 'LKR' };
+      const mockUser = { ...MOCK_USER, name, email, currency: currency || 'PKR' };
       await storage.setItemAsync('authToken', MOCK_TOKEN);
       set({ user: mockUser, token: MOCK_TOKEN, isLoading: false });
       return { success: true };
     }
 
     try {
-      const { data } = await client.post('/auth/register', { name, email, password, currency: currency || 'LKR' });
+      const { data } = await client.post('/auth/register', { name, email, password, currency: currency || 'PKR' });
       const { token, user } = data;
       await storage.setItemAsync('authToken', token);
       client.defaults.headers.common['Authorization'] = `Bearer ${token}`;
