@@ -37,7 +37,7 @@ const OnboardingScreen = ({ navigation }) => {
         <View style={[styles.floatingCard, styles.cardBack]}>
           <View style={styles.cardBadge}>
             <View style={styles.badgeDot} />
-            <Text style={styles.badgeText}>LKR</Text>
+            <Text style={styles.badgeText}>PKR</Text>
           </View>
           <Text style={styles.cardLabel}>Your balance</Text>
           <Text style={styles.cardAmount}>Rs. 40,500.80</Text>

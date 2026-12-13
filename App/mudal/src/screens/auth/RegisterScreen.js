@@ -18,7 +18,7 @@ import InputField from '../../components/InputField';
 import PillButton from '../../components/PillButton';
 import useAuthStore from '../../store/authStore';
 
-const CURRENCIES = ['LKR', 'USD', 'EUR', 'GBP', 'INR'];
+const CURRENCIES = ['PKR', 'USD', 'EUR', 'GBP', 'INR'];
 
 const RegisterScreen = ({ navigation }) => {
   const { colors } = useThemeStore();
@@ -27,7 +27,7 @@ const RegisterScreen = ({ navigation }) => {
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
-  const [currency, setCurrency] = useState('LKR');
+  const [currency, setCurrency] = useState('PKR');
 
   const handleRegister = async () => {
     if (!name.trim() || !email.trim() || !password.trim()) {
