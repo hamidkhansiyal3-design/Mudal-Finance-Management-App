@@ -27,7 +27,7 @@ const HomeScreen = ({ navigation }) => {
   const { transactions, fetchTransactions, isLoading: txLoading } = useTransactionStore();
   const { recurringItems, fetchRecurring, isLoading: recLoading } = useRecurringStore();
 
-  const currency = user?.currency || 'LKR';
+  const currency = user?.currency || 'PKR';
   const firstName = user?.name?.split(' ')[0] || 'User';
 
   const loadData = useCallback(async () => {

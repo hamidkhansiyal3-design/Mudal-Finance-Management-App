@@ -25,7 +25,7 @@ const RecurringDetailScreen = ({ navigation, route }) => {
   const item = route.params.recurring;
   const { user } = useAuthStore();
   const { deleteRecurring, isLoading } = useRecurringStore();
-  const currency = user?.currency || 'LKR';
+  const currency = user?.currency || 'PKR';
 
   const cat = item.category || {};
   const isIncome = item.type === 'income';

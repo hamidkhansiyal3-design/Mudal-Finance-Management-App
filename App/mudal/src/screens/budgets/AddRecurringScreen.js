@@ -38,7 +38,7 @@ const AddRecurringScreen = ({ navigation, route }) => {
   const edit = route?.params?.recurring;
   const { user } = useAuthStore();
   const { addRecurring, updateRecurring, deleteRecurring, isLoading } = useRecurringStore();
-  const currency = user?.currency || 'LKR';
+  const currency = user?.currency || 'PKR';
 
   const [type, setType] = useState(edit?.type || 'expense');
   const [title, setTitle] = useState(edit?.title || '');

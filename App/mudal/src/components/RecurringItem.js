@@ -6,7 +6,7 @@ import typography from '../constants/typography';
 import CategoryIcon from './CategoryIcon';
 import { formatCurrency } from '../utils/formatCurrency';
 
-const RecurringItem = ({ item, currency = 'LKR', onPress }) => {
+const RecurringItem = ({ item, currency = 'PKR', onPress }) => {
   const { colors } = useThemeStore();
   const styles = getStyles(colors);
   const cat = item.category || {};

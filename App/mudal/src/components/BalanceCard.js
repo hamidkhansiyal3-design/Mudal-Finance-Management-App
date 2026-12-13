@@ -5,7 +5,7 @@ import useThemeStore from '../store/themeStore';
 import typography from '../constants/typography';
 import { formatCurrency } from '../utils/formatCurrency';
 
-const BalanceCard = ({ balance = 0, income = 0, expense = 0, currency = 'LKR' }) => {
+const BalanceCard = ({ balance = 0, income = 0, expense = 0, currency = 'PKR' }) => {
   const { colors } = useThemeStore();
   const styles = getStyles(colors);
   const [hidden, setHidden] = useState(false);

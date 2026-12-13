@@ -27,7 +27,7 @@ const AnalyticsScreen = () => {
   const { transactions, fetchTransactions } = useTransactionStore();
   const { budgets, fetchBudgets } = useBudgetStore();
   const [period, setPeriod] = useState('month');
-  const currency = user?.currency || 'LKR';
+  const currency = user?.currency || 'PKR';
 
   useEffect(() => { 
     fetchTransactions(); 

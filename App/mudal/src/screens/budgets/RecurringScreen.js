@@ -19,7 +19,7 @@ const RecurringScreen = ({ navigation }) => {
   const { user } = useAuthStore();
   const { recurringItems, fetchRecurring, deleteRecurring, isLoading } = useRecurringStore();
   const [refreshing, setRefreshing] = useState(false);
-  const currency = user?.currency || 'LKR';
+  const currency = user?.currency || 'PKR';
 
   useEffect(() => { fetchRecurring(); }, []);
 
