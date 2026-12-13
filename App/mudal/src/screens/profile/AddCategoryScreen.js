@@ -74,7 +74,12 @@ const AddCategoryScreen = ({ navigation }) => {
   return (
     <ScreenWrapper backgroundColor={colors.background}>
       <StatusBar barStyle="dark-content" />
-      <ScrollView contentContainerStyle={{ paddingBottom: 40 }} showsVerticalScrollIndicator={false}>
+      <ScrollView
+        style={{ flex: 1 }}
+        contentContainerStyle={{ paddingBottom: 24 }}
+        showsVerticalScrollIndicator={false}
+        keyboardShouldPersistTaps="handled"
+      >
         <View style={styles.header}>
           <TouchableOpacity onPress={() => navigation.goBack()} style={styles.backBtn}><Ionicons name="chevron-back" size={24} color={colors.text} /></TouchableOpacity>
           <Text style={styles.headerTitle}>New Category</Text>
@@ -156,11 +161,11 @@ const AddCategoryScreen = ({ navigation }) => {
             ))}
           </View>
         </View>
-
-        <View style={{ paddingHorizontal: 20, marginTop: 24 }}>
-          <PillButton title="Create Category" onPress={handleSave} loading={isLoading} />
-        </View>
       </ScrollView>
+
+      <View style={styles.footer}>
+        <PillButton title="Create Category" onPress={handleSave} loading={isLoading} />
+      </View>
     </ScreenWrapper>
   );
 };
@@ -202,6 +207,14 @@ const getStyles = (colors) => StyleSheet.create({
   freqChipActive: { backgroundColor: colors.primaryDark, borderColor: colors.primaryDark },
   freqText: { ...typography.caption, color: colors.textSecondary, textTransform: 'capitalize' },
   freqTextActive: { color: colors.textOnDark, fontWeight: '600' },
+  footer: {
+    paddingHorizontal: 20,
+    paddingTop: 12,
+    paddingBottom: 20,
+    backgroundColor: colors.background,
+    borderTopWidth: 1,
+    borderTopColor: colors.borderLight,
+  },
 });
 
 export default AddCategoryScreen;
