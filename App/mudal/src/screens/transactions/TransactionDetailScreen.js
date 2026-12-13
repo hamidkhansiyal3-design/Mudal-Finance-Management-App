@@ -17,7 +17,7 @@ const TransactionDetailScreen = ({ navigation, route }) => {
   const transaction = route.params.transaction;
   const { user } = useAuthStore();
   const { deleteTransaction, isLoading } = useTransactionStore();
-  const currency = user?.currency || 'LKR';
+  const currency = user?.currency || 'PKR';
 
   const isIncome = transaction.type === 'income';
   const cat = transaction.category || {};

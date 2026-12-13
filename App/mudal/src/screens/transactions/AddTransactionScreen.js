@@ -28,7 +28,7 @@ const AddTransactionScreen = ({ navigation, route }) => {
   const { addTransaction, updateTransaction, isLoading } = useTransactionStore();
   const { categories, fetchCategories } = useCategoryStore();
   const { budgets, fetchBudgets } = useBudgetStore();
-  const currency = user?.currency || 'LKR';
+  const currency = user?.currency || 'PKR';
 
   const [type, setType] = useState(editTransaction?.type || initialType);
   const [amount, setAmount] = useState(editTransaction?.amount?.toString() || '');

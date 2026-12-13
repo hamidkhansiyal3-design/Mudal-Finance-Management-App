@@ -18,7 +18,7 @@ const TransactionsListScreen = ({ navigation }) => {
   const { user } = useAuthStore();
   const { transactions, fetchTransactions, isLoading } = useTransactionStore();
   const [refreshing, setRefreshing] = useState(false);
-  const currency = user?.currency || 'LKR';
+  const currency = user?.currency || 'PKR';
 
   useEffect(() => {
     fetchTransactions();
